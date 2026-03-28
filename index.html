@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GTA Traffic & Transit Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>GTA Traffic & Transit Dashboard</h1>
+        <p>Real-time monitoring of highway traffic cameras and commuter facilities across the Greater Toronto Area.</p>
+    </header>
+
+    <section id="map-section">
+        <div id="floating-control">
+            <h3>Roadway Filter</h3>
+            <select id="road-select">
+                <option value="ALL">Loading data...</option>
+            </select>
+        </div>
+
+        <div id="map-container"></div>
+    </section>
+
+    <section id="conditions-section">
+        <div class="section-header">
+            <h2>Highway Carpool Lots</h2>
+            <p>Official Ontario 511 free commuter carpool parking locations</p>
+        </div>
+        
+        <div id="conditions-grid">
+            <p style="text-align: center; color: #888; width: 100%;">Fetching carpool lot data...</p>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
